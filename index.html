@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://code.responsivevoice.org/responsivevoice.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@700&family=Inter:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <title>JS Game</title>
+</head>
+
+<body>
+
+    <div class="container">
+        <div class="container__conteudo">
+            <div class="container__informacoes">
+                <div class="container__texto">
+                    <h1>Jogo do Número Secreto</h1>
+                    <p class="texto__paragrafo">Escolha um número de 1 a 10</p>
+                </div>
+
+                <!-- Seletor de dificuldade -->
+                <div class="dificuldade__seletor">
+                    <label for="dificuldade">Escolha o modo de jogo:</label>
+                    <select id="dificuldade">
+                        <option value="facil">Fácil (5 tentativas)</option>
+                        <option value="medio">Médio (3 tentativas)</option>
+                        <option value="dificil">Difícil (2 tentativas)</option>
+                    </select>
+                    <button onclick="iniciarJogo()" id="iniciarJogo" class="container__botao">Iniciar Jogo</button>
+                </div>
+
+                <div class="container__input-area">
+                    <input type="number" min="1" max="10" class="container__input" disabled>
+                </div>
+
+                <div class="chute container__botoes">
+                    <button onclick="verificarChute()" id="botãoChute" class="container__botao" disabled>Chutar</button>
+                    <button onclick="reiniciarJogo()" id="reiniciar" class="container__botao" disabled>Novo Jogo</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js" defer></script>
+</body>
+
+</html>
