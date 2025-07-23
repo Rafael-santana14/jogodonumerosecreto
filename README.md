@@ -43,6 +43,9 @@ Este projeto foi desenvolvido para praticar lógica de programação utilizando 
    ```
 2. Abra o arquivo `index.html` em seu navegador.
 
+ou
+
+entre no site: https://jogodonumerosecreto-rls.vercel.app/
 ## Imagem de exemplo
 
 ![Exemplo do Jogo]<img width="1052" height="828" alt="image" src="https://github.com/user-attachments/assets/a20a209f-23e1-4db9-a78d-7bf454bd653c" />
